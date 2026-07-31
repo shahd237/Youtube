@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Tube</title>
+</head>
+<body>
+   <div class="container-fluid">
+    <header>
+      <nav class="navbar">
+        <div class="nav-section nav-left">
+          <button class="nav-button menu-button">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <a href="#" class="nav-logo">
+            <img src="images/logo.png" alt="" class="logo-img">
+            <h2 class="logo-title">Code Craft</h2>
+          </a>
+        </div>
+
+        <div class="nav-section nav-center">
+          <form action="" class="search">
+            <input type="search" placeholder="search" required class="search-input">
+            <button class="search-button nav-button">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+          <button class="record-button nav-button">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+
+          <button class="nav-button theme-button" onclick="toggleMode()" id="head">
+            <i class="fa-solid fa-moon head" style="margin-left: 200px;"></i>
+          </button>
+        </div>
+        <img class="user-image" src="images/user.jpg" alt="">
+      </nav>
+    </header>
+   </div>
+
+   <div class="container-fluid">
+    <div class="row">
+      <div class="col buttons">
+        <button type="button" class="btn btn-primary">All</button>
+        <button type="button" class="btn btn-outline-secondary">website</button>
+        <button type="button" class="btn btn-outline-success">Music</button>
+        <button type="button" class="btn btn-outline-danger">Gaming</button>
+        <button type="button" class="btn btn-outline-warning">Node.js</button>
+        <button type="button" class="btn btn-outline-info">javaScript</button>
+        <button type="button" class="btn btn-outline-dark">React JS</button>
+        <button type="button" class="btn btn-outline-secondary">Angular</button>
+        <button type="button" class="btn btn-outline-success">web design</button>
+        <button type="button" class="btn btn-outline-danger">Data analysis</button>
+        <button type="button" class="btn btn-outline-warning">Express</button>
+        <button type="button" class="btn btn-outline-info">Mango</button>
+        <button type="button" class="btn btn-outline-dark">Laravel</button>
+        <button type="button" class="btn btn-outline-danger">asp.net</button>
+      </div>
+    </div>
+    <div class="row">
+      <aside class="col-12 col-md-3 col-lg-2 sidebar">
+        <div class="line-section">
+          
+          <div class="line-links">
+            <a href="#"><i class="fa-solid fa-house"></i> Home </a>
+            <a href="#"><i class="fa-solid fa-video"></i> Shorts</a>
+            <a href="#"><i class="fa-solid fa-tv"></i> SubScripitions</a>
+            <p class="line"></p>
+            <h4>You</h4>
+            <a href="#"><i class="fa-regular fa-user"></i> Your Channel</a>
+            <a href="#"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+            <a href="#"><i class="fa-regular fa-clock"></i> Watch Later</a>
+            <p class="line"></p>
+            <h4>Explore</h4>
+            <a href="#"><i class="fa-solid fa-fire"></i> Trending </a>
+            <a href="#"><i class="fa-solid fa-music"></i> Music </a>
+            <a href="#"><i class="fa-solid fa-trophy"></i> Sports</a>
+            <p class="line"></p>
+            <h4>more from YouTube</h4>
+            <a href="#"><i class="fa-brands fa-youtube"></i> YouTube Plus</a>
+            <a href="#"><i class="fa-solid fa-headphones-simple"></i> YouTube Music</a>
+            <a href="#"><i class="fa-solid fa-child"></i> YouTube Kids</a>
+            <p class="line"></p>
+            <a href="#"><i class="fa-solid fa-gear"></i> Setting</a>
+            <a href="#"><i class="fa-regular fa-file"></i>Report</a>
+            <a href="#"><i class="fa-brands fa-hire-a-helper"></i> Help</a>
+            <a href="#"><i class="fa-solid fa-comment"></i> Feedback</a>
+
+          </div>
+        </div>
+      </aside>
+      <main class="col-12 col-md-9 col-lg-10">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                <img src="https://i.ytimg.com/vi/OORUHkgg4IM/maxresdefault.jpg" alt="" class="img">
+                <div class="capation">
+                  <div class="content">
+                    <p class="time-duration">2:00:00</p>
+                  </div>
+                </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Top 10 Easy To Create JavaScript Games</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">27K Views • 4 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/qOO6lVMhmGc/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">55:00</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="Placeholder Image" class="img-fluid">
+                    <p class="card-title">Build Hangman Game in HTML CSS and JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">42K Views • 1 year ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/cHkN82X3KNU/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">35:08</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Build Hangman Game in HTML CSS and JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">57K Views • 11 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/YEloDYy3DTg/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">1:00:00</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Build Hangman Game in HTML CSS and JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">14.2K Views • 4 days ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/hSSdc8vKP1I/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">1:45:04</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <div class="flex">
+                      <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                      <p class="card-title">Top 10 Easy To Create JavaScript Games</p>
+                    </div>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">17K Views • 10 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/coj-l7IrwGU/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">35:00</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Build Hangman Game in HTML CSS and JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">157K Views • 9 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/6QE8dXq9SOE/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">17:03</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Top 10 Easy To Create JavaScript Games</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">85K Views • 2 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/q4RgxiDM6v0/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">14:00</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Build Hangman Game in HTML CSS and JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">7.2K Views • 2 weeks ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/DLs1X9T1GcY/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">20:12</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Make A Flipping Card UI Design in HTML & CSS</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">27K Views • 4 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/PsNaoDhzQm0/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">40:30</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Make A Flipping Card UI Design in HTML & CSS</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">24K Views • 1 year ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/20Qb7pNMv-4/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">1:04:30</p>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Make A Flipping Card UI Design in HTML & CSS</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">42K Views • 1 year ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/_RSaI2CxlXU/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">50:00</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">How to make Responsive Card Slider in HTML CSS & JavaScript</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">68K Views • 9 months ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+                <div class="info">
+                  <img src="https://i.ytimg.com/vi/cHkN82X3KNU/maxresdefault.jpg" alt="" class="img">
+                  <div class="capation">
+                    <div class="content">
+                      <p class="time-duration">50:15</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Make A Flipping Card UI Design in HTML & CSS</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">27K Views • 4 months ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+              <div class="card" style="width: 18rem;">
+               <div class="info">
+                <img src="https://i.ytimg.com/vi/0_Lwi5ucGwM/maxresdefault.jpg" alt="" class="img">
+                <div class="capation">
+                  <div class="content">
+                    <p class="time-duration">36:18</p>
+                  </div>
+                </div>
+               </div>
+                <div class="card-body">
+                  <div class="flex">
+                    <img src="images/logo.png" alt="logo Image" class="img-fluid">
+                    <p class="card-title">Build A Currency Converter using ReactJS</p>
+                  </div>
+                  <span class="name">CodingNepal</span>
+                  <br>
+                  <span class="name">161K Views • 1 year ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

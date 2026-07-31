@@ -1,0 +1,451 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Style */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    background-color: #fff;
+    /* position: fixed; */
+    width: 100%;
+    /* z-index: 1000; */
+}
+
+
+.navbar .logo-img {
+    border-radius: 50%;
+    width: 35px;
+    cursor: pointer;
+}
+
+.navbar .nav-section, .navbar .search, .navbar .nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .menu-button {
+    border: none;
+    outline: none;
+    font-size: 30px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.navbar .nav-logo {
+    margin-left: 30px;
+    text-decoration: none;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.navbar .nav-logo .logo-title {
+    color: black;
+}
+
+.nav-button {
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+    background-color: #fff;
+    margin-left: 0.25px;
+}
+
+.navbar .nav-button i {
+    display: flex;
+    font-size: 1.53rem;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.navbar .search .search-input {
+    width: 100%;
+    height: 100%;
+    font-size: 1rem;
+    padding: 9px 1rem;
+    border-radius: 25px;
+    outline: none;
+    border-radius: 3.1rem 0 0 3.1rem;
+    border: 1px solid gray;
+}
+
+.navbar .search .search-button {
+    width: auto;
+    padding: 0 1.2rem;
+    border: 1px solid gray;
+    border-radius: 0 3.1rem 3.1rem 0;
+}
+
+.user-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* Responsive Navbar Style */
+@media (max-width: 768px) {
+    .navbar .nav-section, .navbar .search, .navbar .nav-logo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar .search {
+        width: 100%;
+    }
+
+    .navbar .search .search-input {
+        width: calc(100% - 40px);
+    }
+
+    .navbar .search .search-button {
+        width: 40px;
+    }
+
+    .navbar .nav-section {
+        width: 100%;
+    }
+
+    .navbar .nav-logo {
+        margin-left: 0;
+    }
+
+    .navbar .nav-button {
+        margin-left: 0;
+    }
+
+    .navbar .nav-button i {
+        font-size: 1.2rem;
+    }
+
+    .user-image {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+
+/* 
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+
+}
+
+.navbar :where(.logo-img){
+    border-radius: 50%;
+    width: 35px;
+    cursor: pointer;
+}
+
+.navbar :where(.nav-section , .search , .nav-logo){
+    display: flex;
+    align-items: center;
+}
+
+.navbar .menu-button{
+    border: none;
+    outline: none;
+    font-size: 30px;
+    background-color: #fff;
+    margin-left: -250px;
+}
+
+
+.navbar .nav-logo{
+    margin-left: 30px;
+    text-decoration: none;
+    display: flex;
+    gap: 0.5rem;
+}
+.navbar .nav-logo .logo-title{
+    color: black;
+}
+
+.nav-button{
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+    background-color: #fff;
+    margin-left: 0.25px;
+}
+
+/* .navbar i:hover{
+    background-color: rgb(211, 211, 211);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+} */
+
+/* .navbar .nav-button i{
+    display: flex;
+    font-size: 1.53rem;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+
+.navbar .search .search-input{
+    width: 100%;
+    height: 100%;
+    font-size: 1rem;
+    padding: 9px 1rem;
+    border-radius: 25px;
+    outline: none;
+    border-radius: 3.1rem 0 0 3.1rem;
+    border: 1px solid gray;
+}
+
+.navbar .search .search-button{
+    width: auto;
+    padding: 0 1.2rem;
+    border: 1px solid gray;
+    border-radius: 0 3.1rem 3.1rem 0;
+} */
+
+/*Image User Style */
+.user-image{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+} 
+
+/* Card Style*/
+.card-body img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.name{
+    opacity: 0.7;
+    margin-left: 50px;
+}
+
+.card{
+    border: none;
+    outline: none;
+    margin-left: 10px;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-title{
+    margin-left: 10px;
+}
+
+/*Light / dark theme */
+body{
+    background-color: #fff;
+    color: black;
+}
+
+.dark{
+    background-color: #444;
+    color: white;
+}
+
+/* Sidebar Style */
+.sidebar {
+    background-color: #fff;
+    padding: 1rem;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow: auto;
+    width: 250px;
+   margin-top: 55px;
+    
+}
+
+.sidebar .line-section {
+    margin-bottom: 1.5rem;
+}
+
+.sidebar .line-links a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #333;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar .line-links a:hover {
+    background-color: #e9ecef;
+    color: #007bff;
+    border-radius: 20px;
+}
+
+
+.sidebar .line-links .font{
+    font-size: 1.5rem;
+}
+
+.sidebar .line-links i {
+    margin-right: 0.5rem;
+}
+
+body {
+    padding-left: 240px; /* Adjust this value based on the width of your sidebar */
+}
+
+/* dark Mode */
+.dark .sidebar {
+    background-color: #444;
+    color: white;
+}
+
+.dark .sidebar .line-links a {
+    color: white;
+}
+
+.dark .sidebar .line-links a:hover {
+    background-color: #333;
+    color: #007bff;
+    border-radius: 20px;
+}
+
+.sidebar .line-links h4 {
+    color: black;
+    font-size: 1rem;
+}
+
+.dark .menu-button{
+    background-color: #444;;
+}
+.dark .navbar{
+    background-color: #444;
+}
+
+.dark .card{
+    background-color: #444;
+}
+.dark .record-button{
+    background-color: #444;
+}
+.dark .theme-button{
+    background-color: #444;
+}
+
+.dark input{
+    background-color: #444;
+}
+
+.dark .search-button{
+    background-color: #444;
+}
+
+/* hidden Sidebar*/
+body.sidebar-hidden{
+    padding-left: 0;      /* Space For This */
+}
+body.sidebar-hidden .sidebar {
+    width: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body.sidebar-hidden .card{
+    width: 100%;
+    margin-left: 0;
+}
+
+.theme-button{
+    margin-left: -10px;
+}
+
+
+
+.row{
+    padding-left: 10px;
+    width:1200px;
+    margin-top: 30px;
+}
+
+.row .img{
+    width: 270px;
+    height: auto;
+}
+
+
+.line{
+    border-bottom: 2px solid gray;
+}
+
+.row .buttons{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Capation Style */
+.info{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.capation{
+    position: absolute;
+    top: 127px;
+    left: 226px;
+    background-color: #111;
+    width: 43px;
+    height: 22px;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 3px;
+}
+
+
+.content{
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar .nav-section, .navbar .search, .navbar .nav-logo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar .search {
+        width: 100%;
+    }
+
+    .navbar .search .search-input {
+        width: calc(100% - 40px);
+    }
+
+    .navbar .search .search-button {
+        width: 40px;
+    }
+
+    .row {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    body {
+        padding-top: 100px; /* Adjust this value based on the height of your navbar */
+    }
+}
+
+
+
